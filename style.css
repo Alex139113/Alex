@@ -31,3 +31,5 @@ details a{display:block;color:inherit;padding:8px 0}
 #play svg{width:30px;fill:#15302a}
 summary::after{content:"+";margin-left:8px;font-weight:600}
 details[open] summary::after{content:"−"}
+.tick{display:inline-grid;place-items:center;width:26px;height:26px;margin-right:9px;border-radius:50%;background:var(--gold);color:#15302a;font-size:16px;font-weight:800;line-height:1;vertical-align:2px}
+.played h2{color:var(--soft)}

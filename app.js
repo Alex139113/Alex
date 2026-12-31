@@ -27,6 +27,7 @@ function render() {
     const li = el('li'), row = el('div', '', 'row');
     const date = new Date(e.date + 'T12:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
     li.append(el('p', date + ', ' + status(e) + (saved.has(e.id) ? ', on this phone' : ''), 'meta'), el('h2', e.title), el('p', e.description));
+    if (progress[e.id]?.done) { li.className = 'played'; const t = el('span', '✓', 'tick'); t.setAttribute('aria-hidden', 'true'); li.querySelector('h2').prepend(t); }
     const on = current === e && !audio.paused;
     const play = el('button', on ? 'Pause' : progress[e.id]?.at > 5 && !progress[e.id].done ? 'Resume' : 'Play', 'main');
     play.setAttribute('aria-label', play.textContent + ' ' + e.title);
