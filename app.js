@@ -115,7 +115,9 @@ if ('mediaSession' in navigator) for (const [a, f] of Object.entries({ play, pau
   try {
     const r = await fetch('episodes.json', { cache: 'no-cache' }); if (!r.ok) throw 0;
     episodes = (await r.json()).sort((a, b) => b.date.localeCompare(a.date));
-    if ('caches' in window) { const c = await caches.open(AUDIO_CACHE); for (const e of episodes) if (await c.match(url(e))) saved.add(e.id); }
+    if ('caches' in window) { const c = await caches.open(AUDIO_CACHE), keep = new Set(episodes.map(url));
+      for (const q of await c.keys()) if (!keep.has(q.url)) await c.delete(q); // clear downloads of removed episodes
+      for (const e of episodes) if (await c.match(url(e))) saved.add(e.id); }
     render();
     const last = episodes.find(e => e.id === store.get('last')); if (last) start(last, false);
   } catch { say('Your episodes could not load. Check your connection, then reopen the app.'); }

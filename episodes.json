@@ -1,15 +1,156 @@
 [
   {
-    "id": "peer-pressure-sample",
-    "title": "Why peer pressure works on you",
-    "description": "Your heart picks up and your face gets warm. What happens in your body when everyone else says C, and a three-word trick for saying B.",
-    "file": "audio/peer-pressure-sample.m4a",
-    "seconds": 134,
+    "id": "habits",
+    "title": "How habits form, and how to break one",
+    "description": "Why people kept eating week-old popcorn, how long a habit really takes, and four steps to break one without relying on willpower.",
+    "file": "audio/1-habits.m4a",
+    "seconds": 751,
     "date": "2026-12-31",
     "sources": [
-      {"name": "Asch conformity experiment, Simply Psychology", "url": "https://www.simplypsychology.org/asch-conformity.html"},
-      {"name": "Conformity and resistance, The Psychologist", "url": "https://www.bps.org.uk/psychologist/line-between-conformity-and-resistance"},
-      {"name": "Peers and teen risk taking, Chein et al. 2011", "url": "https://pubmed.ncbi.nlm.nih.gov/21499511/"}
+      {
+        "name": "The stale popcorn study, USC News",
+        "url": "https://today.usc.edu/habit-makes-bad-food-too-easy-to-swallow/"
+      },
+      {
+        "name": "How long habits take to form, UCL",
+        "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+      },
+      {
+        "name": "2024 review of 20 habit studies",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39685110/"
+      },
+      {
+        "name": "Wendy Wood on habits, American Psychological Association",
+        "url": "https://apa.org/monitor/2020/11/career-lab-habits"
+      },
+      {
+        "name": "If-then plans, US National Cancer Institute",
+        "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions"
+      }
+    ]
+  },
+  {
+    "id": "scrolling",
+    "title": "What doomscrolling does to your patience and brain",
+    "description": "The three hooks that keep you scrolling, what the research does and doesn't prove, and five ways to get your attention back.",
+    "file": "audio/2-scrolling.m4a",
+    "seconds": 794,
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "name": "Two weeks without phone internet, PNAS Nexus 2025",
+        "url": "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017"
+      },
+      {
+        "name": "Short video review of 71 studies, PsyPost",
+        "url": "https://www.psypost.org/large-meta-analysis-links-tiktok-and-instagram-reels-to-poorer-cognitive-and-mental-health/"
+      },
+      {
+        "name": "A critical look at that review, Reason",
+        "url": "https://reason.com/2025/12/31/study-short-form-video-isnt-rotting-your-brain"
+      },
+      {
+        "name": "Screen time and patience, PLOS One 2020",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7673521"
+      },
+      {
+        "name": "Doomscrolling and anxiety study, 2024",
+        "url": "https://doaj.org/article/8ab055c74b0a45cf8cf23ce4e38f6ad2"
+      },
+      {
+        "name": "Gloria Mark on attention, University of California",
+        "url": "https://www.universityofcalifornia.edu/news/how-sharpen-your-attention-and-meet-your-goals-2024"
+      }
+    ]
+  },
+  {
+    "id": "manipulation",
+    "title": "How to tell when you're being manipulated",
+    "description": "Five moves to watch for, the slow-down test, and what to say when something feels off.",
+    "file": "audio/3-manipulation.m4a",
+    "seconds": 820,
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "name": "Foot-in-the-door study, Freedman and Fraser 1966",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5969145/"
+      },
+      {
+        "name": "Repeat of the zoo study, Tilburg University",
+        "url": "https://research.tilburguniversity.edu/en/publications/does-social-psychology-persist-over-half-a-century-a-direct-repli/"
+      },
+      {
+        "name": "Spotting manipulation online, Science Advances 2022",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9401631"
+      },
+      {
+        "name": "Gaslighting survivor study, Medical Xpress",
+        "url": "https://medicalxpress.com/news/2023-07-gaslighting-relationship-survivor-survey-highlights.html"
+      },
+      {
+        "name": "1800RESPECT, Australian support line",
+        "url": "https://www.1800respect.org.au/"
+      }
+    ]
+  },
+  {
+    "id": "disagree",
+    "title": "How to disagree without a fight",
+    "description": "Why the first three minutes matter, the HEAR method, and how to take a break that actually helps.",
+    "file": "audio/4-disagree.m4a",
+    "seconds": 772,
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "name": "First three minutes study, Gottman 1999",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10526767/"
+      },
+      {
+        "name": "Conversational receptiveness, Harvard Kennedy School",
+        "url": "https://www.hks.harvard.edu/publications/conversational-receptiveness-improving-engagement-opposing-views"
+      },
+      {
+        "name": "Asking how instead of why, Fernbach 2013",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23620547/"
+      },
+      {
+        "name": "The 21-minute exercise, Association for Psychological Science",
+        "url": "https://www.psychologicalscience.org/news/releases/21-minutes-to-marital-satisfaction.html"
+      }
+    ]
+  },
+  {
+    "id": "checkout",
+    "title": "Why shoppers leave at the checkout, and how to fix it",
+    "description": "The psychology between cart and checkout: four things that put buyers off, how to remove them, and what to do on Monday.",
+    "file": "audio/5-checkout.m4a",
+    "seconds": 883,
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "name": "Cart abandonment statistics, Baymard Institute",
+        "url": "https://baymard.com/blog/cart-abandonment-rate"
+      },
+      {
+        "name": "How many form fields a checkout needs, Baymard Institute",
+        "url": "https://baymard.com/blog/checkout-flow-average-form-fields"
+      },
+      {
+        "name": "StubHub hidden fees experiment, Berkeley Haas",
+        "url": "https://newsroom.haas.berkeley.edu/research/buyer-beware-massive-experiment-shows-why-ticket-sellers-hit-you-with-hidden-fees-drip-pricing/"
+      },
+      {
+        "name": "The car wash loyalty card study",
+        "url": "https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html"
+      },
+      {
+        "name": "Displaying prices in Australia, ACCC",
+        "url": "https://www.accc.gov.au/business/pricing/price-displays"
+      },
+      {
+        "name": "Fines over resetting countdown timers, PPC Land",
+        "url": "https://ppc.land/accc-fines-james-lane-and-vuly-59-400-over-sales-that-ran-past-end-dates/"
+      }
     ]
   }
 ]
