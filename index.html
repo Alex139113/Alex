@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vital Knowledge</title>
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vital">
+<meta name="theme-color" content="#eef2ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10201c" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Vital Knowledge</h1><p id="summary"></p></header>
+<main><ol id="list"></ol><p id="message" role="status"></p></main>
+<section id="player" aria-label="Player" hidden>
+  <p id="now"></p>
+  <input id="seek" type="range" min="0" max="100" value="0" step="1" aria-label="Position in episode">
+  <div class="times"><span id="elapsed">0:00</span><span id="left">0:00</span></div>
+  <div class="controls">
+    <button id="speed" aria-label="Playback speed">1×</button>
+    <button id="back" aria-label="Back 15 seconds">−15</button>
+    <button id="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="playicon" d="M7 4l13 8-13 8z"/></svg></button>
+    <button id="forward" aria-label="Forward 30 seconds">+30</button>
+    <span class="spacer"></span>
+  </div>
+</section>
+<audio id="audio" preload="metadata"></audio>
+<script src="app.js"></script>
+</body>
+</html>

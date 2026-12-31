@@ -1,0 +1,33 @@
+:root{color-scheme:light dark;--bg:#eef2ea;--panel:#173b33;--ink:#15302a;--soft:#50675f;--line:#cbd6cb;--gold:#f3b53f;--on:#f4f7ef;--onsoft:#b5cbc2}
+@media(prefers-color-scheme:dark){:root{--bg:#10201c;--panel:#1d453b;--ink:#eaf1e8;--soft:#a3b8af;--line:#2b423b}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 ui-rounded,"SF Pro Rounded",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 calc(250px + env(safe-area-inset-bottom))}
+header,main{max-width:620px;margin:auto;padding:0 20px}
+header{padding-top:28px}
+h1{font-size:34px;line-height:1.1;letter-spacing:-.02em;margin:0}
+header p{color:var(--soft);margin:6px 0 20px}
+ol{list-style:none;margin:0;padding:0}
+li{border-top:1px solid var(--line);padding:20px 0}
+h2{font-size:21px;line-height:1.25;margin:0 0 6px;text-wrap:balance}
+li p{margin:0 0 12px;color:var(--soft)}
+li .meta{font-size:15px;margin-bottom:4px}
+button{font:inherit;color:inherit;background:none;border:0;min-height:44px;min-width:44px;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row button{border-radius:22px;padding:0 18px;border:1px solid var(--line);font-weight:600}
+.row .main{background:var(--gold);border-color:var(--gold);color:#15302a}
+details{margin-top:10px;font-size:15px}
+summary{min-height:44px;display:flex;align-items:center;color:var(--soft);cursor:pointer}
+details a{display:block;color:inherit;padding:8px 0}
+#player{position:fixed;left:0;right:0;bottom:0;background:var(--panel);color:var(--on);border-radius:24px 24px 0 0;padding:18px 20px calc(16px + env(safe-area-inset-bottom))}
+#player>*{max-width:580px;margin-left:auto;margin-right:auto}
+#now{font-weight:600;margin-top:0;margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#seek{display:block;width:100%;height:32px;accent-color:var(--gold)}
+.times{display:flex;justify-content:space-between;font-size:14px;color:var(--onsoft);font-variant-numeric:tabular-nums}
+.controls{display:grid;grid-template-columns:1fr 1fr 72px 1fr 1fr;align-items:center;justify-items:center;margin-top:6px}
+.controls button{font-weight:600;font-variant-numeric:tabular-nums}
+#play{width:68px;height:68px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
+#play svg{width:30px;fill:#15302a}
+summary::after{content:"+";margin-left:8px;font-weight:600}
+details[open] summary::after{content:"−"}

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "peer-pressure-sample",
+    "title": "Why peer pressure works on you",
+    "description": "Your heart picks up and your face gets warm. What happens in your body when everyone else says C, and a three-word trick for saying B.",
+    "file": "audio/peer-pressure-sample.m4a",
+    "seconds": 134,
+    "date": "2026-12-31",
+    "sources": [
+      {"name": "Asch conformity experiment, Simply Psychology", "url": "https://www.simplypsychology.org/asch-conformity.html"},
+      {"name": "Conformity and resistance, The Psychologist", "url": "https://www.bps.org.uk/psychologist/line-between-conformity-and-resistance"},
+      {"name": "Peers and teen risk taking, Chein et al. 2011", "url": "https://pubmed.ncbi.nlm.nih.gov/21499511/"}
+    ]
+  }
+]
